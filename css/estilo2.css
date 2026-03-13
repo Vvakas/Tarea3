@@ -1,0 +1,150 @@
+*{
+    padding: 10px;
+    
+}
+body{
+    background-color: red;
+}
+.padre{
+    height: 700px;
+    background-color: yellow;
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 1fr 3fr;
+    grid-template-rows: 1fr 1fr 1fr 2fr 1fr 1fr;
+    grid-template-areas: "caja1 caja1 caja1 caja1 caja1"
+                         "caja2 caja3 caja3 caja3 caja4"
+                         "caja5 caja5 caja5 caja5 caja6"
+                         "caja7 caja8 caja8 caja8 caja8"
+                         "caja9 caja10 caja11 caja11 caja11"
+                         "caja9 caja10 caja12 caja12 caja12";
+    grid-gap: 10px;
+
+}
+.caja1{
+    color: white;
+    font-size: 60px;
+    background-color: blue;
+    grid-area: caja1;
+}
+.caja2{
+    background-color: blue;
+    grid-area: caja2;
+}
+.caja3{
+    background-color: blue   ;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: blue;
+    grid-area: caja4;
+}
+.caja5{
+    background-color: blue;
+    grid-area: caja5;
+}
+.caja6{
+    background-color: blue;
+    grid-area: caja6;
+}
+.caja7{
+    background-color: blue;
+    grid-area: caja7;
+}
+.caja8{
+    background-color: blue;
+    grid-area: caja8;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+}  
+.caja9{
+    background-color: blue;
+    grid-area: caja9;
+}
+.caja10{
+    background-color: blue;
+    grid-area: caja10;
+}
+.caja11{
+    background-color: blue;
+    grid-area: caja11;
+}
+.caja12{
+    color: white;
+    font-size: 60px;
+    background-color: blue;
+    grid-area: caja12;
+}
+.c1{
+    background-color: blue;
+    width: 86%;
+}
+.c2{
+    background-color: blue;
+    width: 86%;
+}
+.dibujo{
+
+    background-color: blue;
+    position: relative;
+    width: 90%;
+    height: 90%;
+}
+.i1{
+    background-color: white;
+    width: 20px;
+    height: 30px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;  
+    left: 20px;
+    
+}
+.i2{
+    background-color: white;
+    width: 20px;
+    height: 30px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;  
+    left: 120px;
+}
+.i3{
+    background-color: greenyellow;
+    width: 70px;
+    height: 70px;
+    border-radius: 50% ;
+    top: 30px;  
+    left: 35px;
+    position: relative;
+}
+.i4{
+    background-color: black;
+    width: 7px;
+    height: 7px;
+    border-radius: 50% ;
+    top: 15px;  
+    left: 8px;
+    position: absolute;
+    
+}
+.i5{
+    background-color: black;
+    border-radius: 50% ;
+    width: 7px;
+    height: 7px;
+    top: 15px;  
+    left: 50px;
+    position: absolute;
+    
+}
+.i6{
+    background-color: black;
+    width: 30px;
+    height: 1px;
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    border-radius: 50%;
+
+}
